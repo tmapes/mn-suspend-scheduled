@@ -1,8 +1,8 @@
 plugins {
-    id("org.jetbrains.kotlin.jvm") version "2.4.20"
-    id("com.google.devtools.ksp") version "2.3.12"
-    id("io.micronaut.application") version "5.0.2"
-    id("io.micronaut.aot") version "5.0.2"
+    id("org.jetbrains.kotlin.jvm") version "2.5.0"
+    id("com.google.devtools.ksp") version "2.3.15"
+    id("io.micronaut.application") version "5.1.0"
+    id("io.micronaut.aot") version "5.1.0"
 }
 
 version = "0.1"
